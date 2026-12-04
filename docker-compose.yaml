@@ -1,4 +1,9 @@
 services:
+  app:
+    image: hapsal/expert-couscous:latest
+    ports:
+      - 8080:8080
+
   watchtower:
     image: nickfedor/watchtower
     environment:
